@@ -14,14 +14,14 @@
     
     ```json
     {
-      "name": "string",
-      "watering": "string",
-      "sun_requirements": "string",
-      "cycle": "string",
-      "growing_degree_days": "integer",
-      "sowing_method": "string",
-      "harvest_time": "string",
-      "image": "string"
+      "name": "string", (from perenual)
+      "watering": "string", (from perenual)
+      "sun_requirements": "string", (from openFarm)
+      "cycle": "string", (from perenual)
+      "growing_degree_days": "integer", (from openFarm)
+      "sowing_method": "string", (from openFarm)
+      "harvest_time": "string", (from perenual)
+      "image": "string" (from perenual)
     }
     
     ```
