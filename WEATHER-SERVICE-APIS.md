@@ -9,7 +9,7 @@
 - **URL:** `/weather`
 - **Method:** `GET`
 - **Query Parameters:**
-  - `location`: `string` (optional) - The geographical coordinates (latitude, longitude) of the location for which weather data is requested. Defaults to `"46.0400, 11.0759"` if not provided.
+  - `location`: `string` (optional) - The geographical coordinates (latitude, longitude) of the location for which weather data is requested. Defaults to `"46.0400, 11.0759"` if not provided (Trento).
 - **Response:**
   ```json
   {
@@ -21,5 +21,7 @@
       "icon": "string"
     }
   }
+
+for the next 10 days (in totale the json have 10 object containign the forecast for 10 days)
   ```
 
