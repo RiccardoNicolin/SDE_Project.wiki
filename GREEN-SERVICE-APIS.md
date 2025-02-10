@@ -1,6 +1,6 @@
 # Green Service API
 
-## Base URL: `/plants`
+### Base URL: `/plants`
 
 ### Endpoints
 
