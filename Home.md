@@ -1,1 +1,1 @@
-Welcome to the SDE_Project wiki!
+Welcome to the Garden Manager wiki!
