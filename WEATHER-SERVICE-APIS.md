@@ -1,6 +1,6 @@
 # Weather service API
 
-## Base URL: `/weather`
+### Base URL: `/weather`
 
 ### Endpoints
 
